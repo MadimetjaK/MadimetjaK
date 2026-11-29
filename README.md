@@ -21,12 +21,11 @@
 ```bash
 $ cat madi.txt
 
-name       : Madi
+name       : Madimetja Komape
 background : BSc Architecture
-now        : Cybersecurity (blue team)
+now        : Cybersecurity (Blue Team)
 target     : SOC Tier 1 Analyst
-superpower : Designing systems, now learning how to defend them
-status     : Detecting. Investigating. Automating.
+
 ```
 
 I used to design buildings. Now I study how systems get attacked and how to spot it early.
