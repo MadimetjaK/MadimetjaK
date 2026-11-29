@@ -1,7 +1,7 @@
 <!-- ============ BANNER ============ -->
 <div align="center">
 
-<img src="./assets/banner.png" width="100%" alt="Madi Komape" />
+<img src="ghbanner.png" width="100%" alt="Madi Komape" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00E5A8&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%86%92+aspiring+SOC+Tier+1+Analyst;%24+grep+-r+%22suspicious%22+%2Fvar%2Flog;%24+building+detections+%26+automating+response;%24+from+blueprints+to+packet+captures" alt="Typing SVG" />
