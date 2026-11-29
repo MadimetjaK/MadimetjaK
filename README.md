@@ -24,12 +24,11 @@ $ cat madi.txt
 name       : Madimetja Komape
 background : BSc Architecture
 now        : Cybersecurity (Blue Team)
-target     : SOC Tier 1 Analyst
+target     : SOC L1 Analyst / Information Security Intern
 
 ```
 
-I used to design buildings. Now I study how systems get attacked and how to spot it early.
-Architecture taught me to think in structures, dependencies and weak points. That mindset carries straight over to **threat detection and incident response**.
+I am a BSc Architecture graduate with a profound interest in technology and a dedication to solving complex problems. My journey has led me to develop a passion for cybersecurity, and I am now eager to transition into this field, specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
 
 ---
 
