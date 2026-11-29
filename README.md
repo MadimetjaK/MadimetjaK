@@ -1,16 +1,15 @@
 <!-- ============ BANNER ============ -->
 <div align="center">
 
-<img src="ghbanner.png" width="100%" alt="Madi Komape" />
-
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00E5A8&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%86%92+aspiring+SOC+Tier+1+Analyst;%24+grep+-r+%22suspicious%22+%2Fvar%2Flog;%24+building+detections+%26+automating+response;%24+from+blueprints+to+packet+captures" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=60&pause=1200&color=007BFF&center=true&vCenter=true&&height=300&width=1500&lines=%24+Hello+Stranger+,+I'm+Madi;" 
+    alt="Typing SVG" />
 </a>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/madikomape"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/Open%20to-SOC%20Tier%201%20roles-00E5A8?style=for-the-badge&logo=shield&logoColor=white" />
+
+<a href="https://www.linkedin.com/in/madikomape"><img src="https://img.shields.io/badge/Find%20me%20on-LinkedIn-0072b1?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/Based%20in-South%20Africa-007A4D?style=for-the-badge" />
 
 </div>
@@ -148,29 +147,9 @@ End-to-end alert pipeline: detect, enrich, open a case, respond.
 
 ---
 
-## `> GitHub stats`
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-
-</div>
-
----
-
 ## `> Currently`
 
 - 🔭 Hunting for my first **SOC Tier 1 Analyst** role
 - 📚 Sharpening detection engineering and incident triage skills
 - 🧪 Expanding my labs with new attack simulations and detection rules
 
-## `> Let's connect`
-
-Got a SOC opening, a lab idea, or advice for someone breaking into blue team? I'd love to hear from you.
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/madikomape"><img src="https://img.shields.io/badge/Message%20me%20on-LinkedIn-0072b1?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-
-</div>
