@@ -33,7 +33,7 @@ I am a BSc Architecture graduate with a profound interest in technology and a de
 
 ---
 
-## `> Skills & proof of work`
+## `> What Have I Done?`
 
 | Skill | Where I applied it |
 |:--|:--|
@@ -41,7 +41,7 @@ I am a BSc Architecture graduate with a profound interest in technology and a de
 
 ---
 
-## `> Toolbox`
+## `> My Not So Personal Toolbox`
 
 <details open>
 <summary><b>Network</b></summary>
