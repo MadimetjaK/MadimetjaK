@@ -72,17 +72,15 @@ I am a BSc Architecture graduate with a profound interest in technology and a de
 
 ## `> Capture The Flag Challenges`
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<td width="50%" valign="centre">
+  
+### `$ OverTheWire - Bandit`
 
-### OverTheWire - Bandit
+Completed 20 Levels of OverTheWire's Bandit CTF, gaining Linux command line skills.
 
-Completed 20 Levels of OverTheWire's Bandit CTF, gaining Linux commandline skills.
+`Linux Fundamentals` `Networking Basics` `Command Line`
 
-`SIEM` `Log Analysis` `Network Monitoring`
-
-[**View project →**](https://github.com/YOUR-USERNAME/detection-lab)
+[**View project**](https://github.com/YOUR-USERNAME/detection-lab)
 
 </td>
 </tr>
