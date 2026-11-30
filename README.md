@@ -84,5 +84,3 @@ Completed 20 Levels of OverTheWire's Bandit CTF, gaining Linux command line skil
 [**View project**](https://github.com/MadimetjaK/OverTheWire-Bandit-Journal)
 
 </td>
-</tr>
-</table>
