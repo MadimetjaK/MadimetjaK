@@ -81,6 +81,6 @@ Completed 20 Levels of OverTheWire's Bandit CTF, gaining Linux command line skil
 
 `Linux Fundamentals` `Networking Basics` `Command Line`
 
-[**View project**](https://github.com/MadimetjaK/OverTheWire-Bandit-Journal)
+[**View Write-ups**](https://github.com/MadimetjaK/OverTheWire-Bandit-Journal)
 
 </td>
