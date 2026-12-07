@@ -65,7 +65,6 @@ I am a BSc Architecture graduate with a profound interest in technology and a de
 <br/>
 
 <a href="https://docs.splunk.com/"><img src="https://img.shields.io/badge/-Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" /></a>
-<a href="https://www.elastic.co/docs"><img src="https://img.shields.io/badge/-Elastic-005571?style=for-the-badge&logo=elastic&logoColor=white" /></a>
 <a href="https://documentation.wazuh.com/"><img src="https://img.shields.io/badge/-Wazuh-005EB8?style=for-the-badge&logo=wazuh&logoColor=white" /></a>
 
 </details>
