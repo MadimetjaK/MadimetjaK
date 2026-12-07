@@ -47,7 +47,7 @@ I am a BSc Architecture graduate with a profound interest in technology and a de
 <summary><b>Network</b></summary>
 <br/>
 
-<img src="https://img.shields.io/badge/-Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+<a href="https://www.wireshark.org/docs/"><img src="https://img.shields.io/badge/-Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" /></a>
 
 </details>
 
@@ -55,8 +55,8 @@ I am a BSc Architecture graduate with a profound interest in technology and a de
 <summary><b>Scripting</b></summary>
 <br/>
 
-<img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/-Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+<a href="https://docs.python.org/3/"><img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /></a>
+<a href="https://www.gnu.org/software/bash/manual/"><img src="https://img.shields.io/badge/-Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" /></a>
 
 </details>
 
@@ -64,8 +64,9 @@ I am a BSc Architecture graduate with a profound interest in technology and a de
 <summary><b>SIEM</b></summary>
 <br/>
 
-<img src="https://img.shields.io/badge/-Wazuh-005EB8?style=for-the-badge&logo=wazuh&logoColor=white" />
-<img src="https://img.shields.io/badge/-Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" />
+<a href="https://docs.splunk.com/"><img src="https://img.shields.io/badge/-Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" /></a>
+<a href="https://www.elastic.co/docs"><img src="https://img.shields.io/badge/-Elastic-005571?style=for-the-badge&logo=elastic&logoColor=white" /></a>
+<a href="https://documentation.wazuh.com/"><img src="https://img.shields.io/badge/-Wazuh-005EB8?style=for-the-badge&logo=wazuh&logoColor=white" /></a>
 
 </details>
 
