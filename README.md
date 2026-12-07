@@ -27,7 +27,7 @@ now        : Cybersecurity (Blue Team)
 target     : Information Security Intern / SOC L1 Analyst
 
 ```
-### `TL;DR`
+### `> echo`
 
 I am a BSc Architecture graduate with a profound interest in technology and a dedication to solving complex problems. My journey has led me to develop a passion for cybersecurity, and I am now eager to transition into this field, specifically aiming towards a **Defensive** security role.
 
