@@ -2,7 +2,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=60&pause=1200&color=007BFF&center=true&vCenter=true&&height=300&width=1500&lines=%24+Hello+stranger,+I'm+Madi;" 
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=60&pause=1200&color=007BFF&center=true&vCenter=true&&height=300&width=1500&lines=%24+Hey+stranger,+I'm+Madi;" 
     alt="Typing SVG" />
 </a>
 
