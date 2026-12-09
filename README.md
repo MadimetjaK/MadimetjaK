@@ -31,6 +31,8 @@ target     : Information Security Intern / SOC L1 Analyst
 
 I am a BSc Architecture and Cybersecurity graduate with a profound interest in technology and a dedication to solving complex problems. My journey has led me to develop a passion for cybersecurity, and I am now eager to transition into this field, specifically aiming towards a **Defensive** security role.
 
+This space my digital sandbox where I document my learning journey, experiment with new tools, and test out ideas I find interesting. Feel free to explore my repositories, and know that most of what you'll find here are works in progress, curiosity-driven projects, and notes from things I'm building along the way.
+
 ---
 
 ## `> Projects`
