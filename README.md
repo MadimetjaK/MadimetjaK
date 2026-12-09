@@ -33,11 +33,11 @@ I am a BSc Architecture graduate with a profound interest in technology and a de
 
 ---
 
-## `> What Have I Done?`
+## `> Projects`
 
-| Skill | Where I applied it |
+| Project | Write-Up |
 |:--|:--|
-|  |  |
+| Vulnerability Assessment Homelab | [**View Vulnerability Assessment Homelab**](https://github.com/MadimetjaK/Vulnerablity-Assessment-VAPT-Homelab/blob/main/VAPT_Report-Metasploitable_Homelab.md) |
 
 ---
 
