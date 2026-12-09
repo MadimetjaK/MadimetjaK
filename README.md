@@ -22,7 +22,7 @@
 $ cat madi.txt
 
 name       : Madimetja Komape
-background : BSc Architecture
+background : Architecture
 now        : Cybersecurity (Blue Team)
 target     : Information Security Intern / SOC L1 Analyst
 
