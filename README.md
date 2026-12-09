@@ -68,6 +68,15 @@ I am a BSc Architecture and Cybersecurity graduate with a profound interest in t
 
 </details>
 
+<details open>
+<summary><b>Red Teaming</b></summary>
+<br/>
+    <a href="https://docs.tenable.com/nessus/"><img src="https://img.shields.io/badge/-Nessus-00C1DE?style=for-the-badge&logoColor=white" /></a>
+    <a href="https://docs.metasploit.com/"><img src="https://img.shields.io/badge/-Metasploit-2596CD?style=for-the-badge&logoColor=white" /></a>
+    <a href="https://nmap.org/docs.html"><img src="https://img.shields.io/badge/-Nmap-4682B4?style=for-the-badge&logoColor=white" /></a>
+    <a href="https://www.kali.org/docs/"><img src="https://img.shields.io/badge/-Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" /></a>
+  
+</details>
 ---
 
 ## `> Capture The Flag Challenges`
