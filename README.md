@@ -71,7 +71,7 @@ This space is my digital sandbox where I document my learning journey, experimen
 </details>
 
 <details open>
-<summary><b>Red Teaming</b></summary>
+<summary><b>Pen Testing</b></summary>
 <br/>
     <a href="https://docs.tenable.com/nessus/"><img src="https://img.shields.io/badge/-Nessus-00C1DE?style=for-the-badge&logoColor=white" /></a>
     <a href="https://docs.metasploit.com/"><img src="https://img.shields.io/badge/-Metasploit-2596CD?style=for-the-badge&logoColor=white" /></a>
